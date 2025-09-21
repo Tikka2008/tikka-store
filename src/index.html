@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TIKKA x RASI - TikTok Boosting Store</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0; 
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1c1c2c, #3a3a5c);
+    color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 5px;
+  }
+  header h2 {
+    font-weight: 400;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    color: #bbb;
+  }
+
+  .container {
+    max-width: 480px;
+    background: rgba(0,0,0,0.6);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #560bad88;
+  }
+
+  .prices, .combo, .followers {
+    margin-bottom: 25px;
+  }
+  h3 {
+    border-bottom: 2px solid #560bad;
+    padding-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+  }
+  p {
+    font-size: 1.1rem;
+    margin: 7px 0;
+    font-weight: 500;
+  }
+  
+  .combo p {
+    color: #ffcb05;
+    font-weight: 600;
+  }
+
+  .footer-text {
+    font-size: 1rem;
+    font-style: italic;
+    margin-top: 20px;
+    text-align: center;
+    color: #ddd;
+  }
+
+  .contacts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0 10px;
+  }
+  .contact-link {
+    display: flex;
+    align-items: center;
+    background: #25D366;
+    padding: 12px 25px;
+    border-radius: 50px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+    box-shadow: 0 0 15px #25d366aa;
+    transition: background-color 0.3s ease;
+  }
+  .contact-link:hover {
+    background-color: #1ebe57;
+  }
+  .contact-link img {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+  }
+
+  button.order-btn {
+    display: block;
+    margin: 25px auto 0;
+    background: #ff3b3b;
+    border: none;
+    padding: 18px 50px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff3b3baa;
+    transition: background-color 0.3s ease;
+    color: white;
+  }
+  button.order-btn:hover {
+    background: #e23333;
+  }
+
+  /* Responsive */
+  @media (max-width: 520px) {
+    .container {
+      width: 90vw;
+      padding: 25px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>TIKKA x RASI</h1>
+  <h2>TIK TOK BOOSTING STORE</h2>
+</header>
+
+<div class="container">
+  <section class="prices">
+    <h3>PRICE LIST</h3>
+    <p>1K LIKE 10K VIEWS = LKR 250</p>
+    <p>2K LIKE 20K VIEWS = LKR 500</p>
+    <p>3K LIKE 30K VIEWS = LKR 750</p>
+    <p>4K LIKE 40K VIEWS = LKR 1000</p>
+  </section>
+
+  <section class="combo">
+    <h3>COMBO OFFER</h3>
+    <p>10K LIKE 50K VIEWS = LKR 900</p>
+    <p>50K LIKE 100K VIEWS = LKR 1950</p>
+  </section>
+
+  <section class="followers">
+    <h3>TIK TOK 1K FOLLOWERS</h3>
+    <p>LKR 750</p>
+  </section>
+
+  <p class="footer-text">
+    ඔබට අවශ්‍ය VIEWS, LIKES ඕනම ප්‍රමාණයක් ලබාගත හැක
+  </p>
+
+  <div class="contacts">
+    <a href="https://wa.me/94761180276" target="_blank" class="contact-link">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+      0761180276
+    </a>
+    <a href="https://wa.me/94701986512" target="_blank" class="contact-link">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+      0701986512
+    </a>
+  </div>
+  <button class="order-btn" onclick="sendWhatsApp()">Order Now</button>
+</div>
+
+<script>
+  function sendWhatsApp() {
+    const phone = '94761180276'; // ඔයාගේ WhatsApp නම්බර්
+    const message = encodeURIComponent(`Hello, I want to place an order from TIKKA x RASI TikTok Boosting Store. Please assist me.`);
+
+    const url = `https://wa.me/+94761180276?text=Order now`;
+    window.open(url, '_blank')
+  }
+</script>
+
+</body>
+</html>
